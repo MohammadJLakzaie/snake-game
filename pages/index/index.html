@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snake-project</title>
+    <link rel="stylesheet" href="/styles/output.css">
+</head>
+<body>
+    
+  <div class="container flex flex-col justify-center mx-auto w-2/5 items-center mt-24 border-8 border-black-500 rounded">
+    <!-- dispaly of game  -->
+    <div class="h-60 w-60 bg-lime-600 justify-center items-center mt-3 mb-5 rounded  border-8 border-black-500">
+      <!-- snake section -->
+       <canvas id="game" width="225" height="225">:</canvas>
+      <!-- food section -->
+      <div></div>
+    </div>
+    <!-- buttons -->
+    <div class="flex flex-col justify-center gap-5 mb-5 w-96">
+      <button class=" play bg-transparent hover:bg-black text-white-700  hover:text-white py-2 w-full border border-black hover:border-transparent rounded mx-auto">PLAY</button>
+      <!-- <button class="bg-transparent hover:bg-blue-500 text-blue-700  hover:text-white py-2 px-4 border border-blue-500 hover:border-transparent rounded mx-auto">PAUSE</button> -->
+      <!-- <button class="bg-transparent hover:bg-black text-white-700  hover:text-white py-2 w-full border border-black hover:border-transparent rounded mx-auto">RESTART</button> -->
+    </div>
+    <!-- show score -->
+     <div class="  bg-amber-400 flex items-center justify-center w-96 h-12 rounded mb-3 border-2 border-black-500"><p>SCORE : <p class="stare"></p> </p></div>
+  </div>
+
+    <script type="module" src="/src/main.ts/main.js"></script>
+</body>
+</html>

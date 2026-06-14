@@ -1,0 +1,10 @@
+{
+    "compilerOptions" : {
+        "target" : "ES6"
+    } ,
+<<<<<<< HEAD
+    "include" : ["src/**/*", "tsconfig.json"] 
+=======
+    "include" : ["src/**/*"] 
+>>>>>>> 88388b0a0250399504d9787e4b344e6319164fee
+}
